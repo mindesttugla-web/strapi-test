@@ -1,0 +1,5 @@
+{
+  "extends": "@strapi/admin/tsconfig",
+  "include": ["../plugins/**/admin/src/**/*", "./"],
+  "exclude": ["node_modules/"]
+}

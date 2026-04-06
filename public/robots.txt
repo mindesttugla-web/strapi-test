@@ -1,0 +1,4 @@
+# To learn more about the usage of robots.txt files,
+# see https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow:
